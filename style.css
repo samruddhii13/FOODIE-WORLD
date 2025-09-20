@@ -1,0 +1,144 @@
+/* Basic Reset */
+body{
+    background-color: #1198ba;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body and font */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background:#6cc0d5;
+  color: #4b2e05;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #d84315;
+  padding: 15px 30px;
+  color: white;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color:blue;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Hero Section */
+#hero {
+  text-align: center;
+  margin: 40px 0;
+  background-color: #ffcc80;
+  padding: 40px 20px;
+  border-radius: 12px;
+}
+
+#hero h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+#hero p {
+  font-size: 1.2rem;
+}
+
+/* Dishes Section */
+#dishes {
+  margin-bottom: 40px;
+}
+
+#dishes h2 {
+  text-align:left;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #d84315;
+  font-weight: 700;
+}
+
+.dish-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgb(216 67 21 / 0.3);
+  width: 300px;
+  margin: 0 auto 30px auto;
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.dish-card:hover {
+  transform: scale(1.05);
+}
+
+.dish-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 8px rgb(216 67 21 / 0.2);
+}
+
+.dish-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  color: #a63800;
+  font-weight: 700;
+}
+
+/* About Section */
+#about {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  text-align: center;
+  font-style: italic;
+  color: #6d4c41;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9rem;
+  color: #a63800;
+}
+
+/* Responsive layout */
+@media (min-width: 700px) {
+  #dishes {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .dish-card {
+    margin: 0;
+  }
+}
